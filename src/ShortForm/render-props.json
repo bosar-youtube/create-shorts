@@ -1,0 +1,629 @@
+{
+  "config": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationInFrames": 870,
+    "sourceFile": "work-claude-content-studio/clip-0.mp4",
+    "title": "claude-changed-content-creation",
+    "segments": [
+      {
+        "id": "full",
+        "type": "speaker",
+        "visualType": "mixed",
+        "startFrame": 0,
+        "durationInFrames": 870,
+        "sourceFile": "work-claude-content-studio/clip-0.mp4",
+        "sourceStartSec": 0
+      }
+    ],
+    "captions": [
+      {
+        "words": [
+          {
+            "word": "So",
+            "start": 0,
+            "end": 0.24,
+            "highlight": false
+          },
+          {
+            "word": "this",
+            "start": 0.24,
+            "end": 0.48,
+            "highlight": false
+          },
+          {
+            "word": "is",
+            "start": 0.48,
+            "end": 0.64,
+            "highlight": true
+          },
+          {
+            "word": "my",
+            "start": 0.64,
+            "end": 0.88,
+            "highlight": false
+          },
+          {
+            "word": "Content",
+            "start": 0.88,
+            "end": 1.36,
+            "highlight": false
+          }
+        ],
+        "startFrame": 0,
+        "durationInFrames": 41
+      },
+      {
+        "words": [
+          {
+            "word": "Studio,",
+            "start": 1.36,
+            "end": 2.1599998,
+            "highlight": false
+          },
+          {
+            "word": "a",
+            "start": 2.1599998,
+            "end": 2.32,
+            "highlight": false
+          },
+          {
+            "word": "system",
+            "start": 2.32,
+            "end": 2.6399999,
+            "highlight": true
+          },
+          {
+            "word": "that",
+            "start": 2.6399999,
+            "end": 2.8,
+            "highlight": false
+          },
+          {
+            "word": "I",
+            "start": 2.8,
+            "end": 2.96,
+            "highlight": false
+          }
+        ],
+        "startFrame": 41,
+        "durationInFrames": 48
+      },
+      {
+        "words": [
+          {
+            "word": "built",
+            "start": 2.96,
+            "end": 3.1999998,
+            "highlight": false
+          },
+          {
+            "word": "with",
+            "start": 3.1999998,
+            "end": 3.52,
+            "highlight": false
+          },
+          {
+            "word": "Cloud",
+            "start": 3.52,
+            "end": 3.84,
+            "highlight": true
+          },
+          {
+            "word": "Code",
+            "start": 3.84,
+            "end": 4.08,
+            "highlight": false
+          },
+          {
+            "word": "that",
+            "start": 4.08,
+            "end": 4.4,
+            "highlight": false
+          }
+        ],
+        "startFrame": 89,
+        "durationInFrames": 43
+      },
+      {
+        "words": [
+          {
+            "word": "automates",
+            "start": 4.4,
+            "end": 5.04,
+            "highlight": false
+          },
+          {
+            "word": "80%",
+            "start": 5.04,
+            "end": 5.7599998,
+            "highlight": false
+          },
+          {
+            "word": "of",
+            "start": 5.7599998,
+            "end": 5.92,
+            "highlight": true
+          },
+          {
+            "word": "my",
+            "start": 5.92,
+            "end": 6.08,
+            "highlight": false
+          },
+          {
+            "word": "content",
+            "start": 6.08,
+            "end": 6.48,
+            "highlight": false
+          }
+        ],
+        "startFrame": 132,
+        "durationInFrames": 62
+      },
+      {
+        "words": [
+          {
+            "word": "creation",
+            "start": 6.48,
+            "end": 6.7999997,
+            "highlight": false
+          },
+          {
+            "word": "workflow.",
+            "start": 6.7999997,
+            "end": 7.52,
+            "highlight": false
+          },
+          {
+            "word": "From",
+            "start": 7.52,
+            "end": 7.7599998,
+            "highlight": true
+          },
+          {
+            "word": "researching",
+            "start": 7.7599998,
+            "end": 8.32,
+            "highlight": false
+          },
+          {
+            "word": "the",
+            "start": 8.32,
+            "end": 8.639999,
+            "highlight": false
+          }
+        ],
+        "startFrame": 194,
+        "durationInFrames": 65
+      },
+      {
+        "words": [
+          {
+            "word": "best",
+            "start": 8.639999,
+            "end": 8.8,
+            "highlight": false
+          },
+          {
+            "word": "ideas",
+            "start": 8.8,
+            "end": 9.2,
+            "highlight": false
+          },
+          {
+            "word": "to",
+            "start": 9.2,
+            "end": 9.679999,
+            "highlight": true
+          },
+          {
+            "word": "writing",
+            "start": 9.679999,
+            "end": 10.08,
+            "highlight": false
+          },
+          {
+            "word": "scripts,",
+            "start": 10.08,
+            "end": 10.719999,
+            "highlight": false
+          }
+        ],
+        "startFrame": 259,
+        "durationInFrames": 62
+      },
+      {
+        "words": [
+          {
+            "word": "generating",
+            "start": 10.719999,
+            "end": 11.12,
+            "highlight": false
+          },
+          {
+            "word": "thumbnails,",
+            "start": 11.12,
+            "end": 11.92,
+            "highlight": false
+          },
+          {
+            "word": "creating",
+            "start": 11.92,
+            "end": 12.24,
+            "highlight": true
+          },
+          {
+            "word": "shorts,",
+            "start": 12.24,
+            "end": 12.88,
+            "highlight": false
+          }
+        ],
+        "startFrame": 322,
+        "durationInFrames": 65
+      },
+      {
+        "words": [
+          {
+            "word": "repurposing",
+            "start": 12.88,
+            "end": 13.44,
+            "highlight": false
+          },
+          {
+            "word": "across",
+            "start": 13.44,
+            "end": 13.84,
+            "highlight": true
+          },
+          {
+            "word": "platforms,",
+            "start": 13.84,
+            "end": 14.639999,
+            "highlight": false
+          }
+        ],
+        "startFrame": 386,
+        "durationInFrames": 53
+      },
+      {
+        "words": [
+          {
+            "word": "and",
+            "start": 14.639999,
+            "end": 14.719999,
+            "highlight": false
+          },
+          {
+            "word": "publishing.",
+            "start": 14.719999,
+            "end": 15.28,
+            "highlight": false
+          },
+          {
+            "word": "Everything",
+            "start": 15.375,
+            "end": 15.775,
+            "highlight": true
+          },
+          {
+            "word": "basically",
+            "start": 15.775,
+            "end": 16.175,
+            "highlight": false
+          },
+          {
+            "word": "from",
+            "start": 16.175,
+            "end": 16.495,
+            "highlight": false
+          }
+        ],
+        "startFrame": 439,
+        "durationInFrames": 56
+      },
+      {
+        "words": [
+          {
+            "word": "one",
+            "start": 16.495,
+            "end": 16.735,
+            "highlight": false
+          },
+          {
+            "word": "dashboard.",
+            "start": 16.735,
+            "end": 17.375,
+            "highlight": false
+          },
+          {
+            "word": "And",
+            "start": 17.375,
+            "end": 17.535,
+            "highlight": true
+          },
+          {
+            "word": "in",
+            "start": 17.535,
+            "end": 17.775,
+            "highlight": false
+          },
+          {
+            "word": "this",
+            "start": 17.775,
+            "end": 18.015,
+            "highlight": false
+          }
+        ],
+        "startFrame": 495,
+        "durationInFrames": 46
+      },
+      {
+        "words": [
+          {
+            "word": "video,",
+            "start": 18.015,
+            "end": 18.494999,
+            "highlight": false
+          },
+          {
+            "word": "I'll",
+            "start": 18.494999,
+            "end": 18.735,
+            "highlight": false
+          },
+          {
+            "word": "walk",
+            "start": 18.735,
+            "end": 18.895,
+            "highlight": true
+          },
+          {
+            "word": "you",
+            "start": 18.895,
+            "end": 19.055,
+            "highlight": false
+          },
+          {
+            "word": "through",
+            "start": 19.055,
+            "end": 19.215,
+            "highlight": false
+          }
+        ],
+        "startFrame": 540,
+        "durationInFrames": 36
+      },
+      {
+        "words": [
+          {
+            "word": "the",
+            "start": 19.215,
+            "end": 19.455,
+            "highlight": false
+          },
+          {
+            "word": "whole",
+            "start": 19.455,
+            "end": 19.775,
+            "highlight": true
+          },
+          {
+            "word": "system,",
+            "start": 19.775,
+            "end": 20.494999,
+            "highlight": false
+          }
+        ],
+        "startFrame": 576,
+        "durationInFrames": 38
+      },
+      {
+        "words": [
+          {
+            "word": "every",
+            "start": 20.494999,
+            "end": 20.735,
+            "highlight": false
+          },
+          {
+            "word": "tab,",
+            "start": 20.735,
+            "end": 21.215,
+            "highlight": false
+          },
+          {
+            "word": "how",
+            "start": 21.215,
+            "end": 21.375,
+            "highlight": true
+          },
+          {
+            "word": "it",
+            "start": 21.375,
+            "end": 21.535,
+            "highlight": false
+          },
+          {
+            "word": "works,",
+            "start": 21.535,
+            "end": 22.095,
+            "highlight": false
+          }
+        ],
+        "startFrame": 615,
+        "durationInFrames": 48
+      },
+      {
+        "words": [
+          {
+            "word": "and",
+            "start": 22.095,
+            "end": 22.175,
+            "highlight": false
+          },
+          {
+            "word": "what",
+            "start": 22.175,
+            "end": 22.494999,
+            "highlight": false
+          },
+          {
+            "word": "it",
+            "start": 22.494999,
+            "end": 22.654999,
+            "highlight": true
+          },
+          {
+            "word": "can",
+            "start": 22.654999,
+            "end": 22.815,
+            "highlight": false
+          },
+          {
+            "word": "do.",
+            "start": 22.815,
+            "end": 23.135,
+            "highlight": false
+          }
+        ],
+        "startFrame": 663,
+        "durationInFrames": 31
+      },
+      {
+        "words": [
+          {
+            "word": "And",
+            "start": 23.135,
+            "end": 23.295,
+            "highlight": false
+          },
+          {
+            "word": "at",
+            "start": 23.295,
+            "end": 23.535,
+            "highlight": false
+          },
+          {
+            "word": "the",
+            "start": 23.535,
+            "end": 23.695,
+            "highlight": true
+          },
+          {
+            "word": "end,",
+            "start": 23.695,
+            "end": 24.015,
+            "highlight": false
+          }
+        ],
+        "startFrame": 694,
+        "durationInFrames": 26
+      },
+      {
+        "words": [
+          {
+            "word": "I'll",
+            "start": 24.015,
+            "end": 24.335,
+            "highlight": false
+          },
+          {
+            "word": "show",
+            "start": 24.335,
+            "end": 24.575,
+            "highlight": false
+          },
+          {
+            "word": "you",
+            "start": 24.575,
+            "end": 24.814999,
+            "highlight": true
+          },
+          {
+            "word": "how",
+            "start": 24.814999,
+            "end": 25.135,
+            "highlight": false
+          },
+          {
+            "word": "you",
+            "start": 25.135,
+            "end": 25.535,
+            "highlight": false
+          }
+        ],
+        "startFrame": 720,
+        "durationInFrames": 46
+      },
+      {
+        "words": [
+          {
+            "word": "can",
+            "start": 25.535,
+            "end": 25.855,
+            "highlight": false
+          },
+          {
+            "word": "get",
+            "start": 25.855,
+            "end": 26.015,
+            "highlight": false
+          },
+          {
+            "word": "the",
+            "start": 26.015,
+            "end": 26.255001,
+            "highlight": true
+          },
+          {
+            "word": "exact",
+            "start": 26.255001,
+            "end": 26.654999,
+            "highlight": false
+          },
+          {
+            "word": "same",
+            "start": 26.654999,
+            "end": 27.055,
+            "highlight": false
+          }
+        ],
+        "startFrame": 766,
+        "durationInFrames": 46
+      },
+      {
+        "words": [
+          {
+            "word": "system",
+            "start": 27.055,
+            "end": 27.455,
+            "highlight": false
+          },
+          {
+            "word": "installed",
+            "start": 27.455,
+            "end": 28.095,
+            "highlight": false
+          },
+          {
+            "word": "in",
+            "start": 28.095,
+            "end": 28.415,
+            "highlight": true
+          },
+          {
+            "word": "one",
+            "start": 28.415,
+            "end": 29.375,
+            "highlight": false
+          }
+        ],
+        "startFrame": 812,
+        "durationInFrames": 70
+      }
+    ]
+  }
+}

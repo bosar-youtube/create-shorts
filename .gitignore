@@ -1,0 +1,8 @@
+node_modules/
+.env
+out/
+public/work-*/
+public/clip-*
+public/pipeline-*
+public/*.json
+*.tsbuildinfo
